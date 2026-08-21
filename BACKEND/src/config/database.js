@@ -6,4 +6,3 @@ const main = async function(){
 }
 
 module.exports=main; 
-console.log("hello mongoose");
